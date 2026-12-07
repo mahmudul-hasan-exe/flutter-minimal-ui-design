@@ -1,0 +1,17 @@
+{
+  "name": "flutter-minimal-ui-design",
+  "displayName": "Flutter Minimal UI Design",
+  "version": "1.0.0",
+  "description": "Clean Monochrome Editorial & Bento Minimal UI design system for Flutter with Iconly icons, Google Fonts (Plus Jakarta Sans & Hind Siliguri), and strict English + Bangla parity.",
+  "author": {
+    "name": "Mahmudul Hasan",
+    "url": "https://github.com/mahmudul-hasan-exe"
+  },
+  "homepage": "https://github.com/mahmudul-hasan-exe/flutter-minimal-ui-design",
+  "repository": "https://github.com/mahmudul-hasan-exe/flutter-minimal-ui-design",
+  "suggestedPrompts": [
+    "Build a new Flutter app using the Flutter Minimal UI Design system",
+    "Refactor my existing Flutter UI to Clean Monochrome Bento Minimal style",
+    "Add strict English and Bangla localization with Hind Siliguri and Iconly icons"
+  ]
+}
