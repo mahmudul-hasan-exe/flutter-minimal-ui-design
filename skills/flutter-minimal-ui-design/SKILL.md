@@ -1,10 +1,21 @@
 ---
 name: flutter-minimal-ui-design
 description: >-
-  Clean Monochrome Editorial & Bento Minimal UI design system for Flutter apps.
-  Use when designing, building, or refactoring Flutter screens, themes, pills,
-  grids, bottom sheets, Iconly icons, Google Fonts (Plus Jakarta Sans & Hind
-  Siliguri), and strict 1-to-1 English and Bangla bilingual interfaces.
+  Clean Monochrome Editorial & Bento Minimal UI design system for Flutter
+  Material 3 apps in any language. Use when designing, building, or refactoring
+  Flutter screens, light/dark themes, MinimalPill controls, Bento grids, bottom
+  sheets, Dart 3.13+ safe Iconly wrappers, Google Fonts typography (Plus Jakarta
+  Sans default, swappable to any script), and optional strict bilingual parity
+  (includes EN/BN reference). Do not use for web-only React/CSS styling,
+  Cupertino-only apps, or heavy glassmorphic/3D UIs.
+license: MIT
+compatibility: >-
+  Works with any Agent Skills compatible coding agent (Claude Code, Cursor,
+  Codex CLI, Gemini CLI, VS Code Copilot, Antigravity). Pure markdown and Dart
+  reference skill; no external runtime or CLI installation required.
+metadata:
+  author: SoftSync Agency
+  version: "1.0.0"
 ---
 
 # Flutter Minimal UI Design
